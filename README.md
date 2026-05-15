@@ -384,8 +384,3 @@ element.classList.add('expanded');
 
 ---
 
-## Downloadable Resources
-
-[JavaScript Visual Guide](sandbox:///mnt/agents/output/js_visual_guide.png)
-
-[CSS Box Model & JS Interaction](sandbox:///mnt/agents/output/css_js_interaction.png)
